@@ -10,6 +10,11 @@
     },
     "android": {
       "package": "com.kemet.one"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "1f9735ad-7824-4c5c-b690-e0d4c51db059"
+      }
     }
   }
 }
