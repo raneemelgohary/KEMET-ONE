@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "KEMET ONE",
+    "slug": "kemet-one",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kemet.one"
+    },
+    "android": {
+      "package": "com.kemet.one"
+    }
+  }
+}
